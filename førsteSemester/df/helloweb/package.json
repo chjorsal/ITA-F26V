@@ -1,0 +1,16 @@
+
+{
+    "name": "helloweb",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev-server": "nodemon backend/server.js",
+        "prod-server": "node backend/server.js"
+    },
+    "dependencies": {
+        "express": "5.2.1"
+    },
+    "devDependencies": {
+        "nodemon": "3.1.14"
+    }
+}
